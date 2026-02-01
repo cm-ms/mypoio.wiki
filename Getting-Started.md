@@ -1,7 +1,8 @@
 ## Getting MyPoio up and running takes less than 5 minutes.
 
-1. Installation
-Add the following dependency to your `pom.xml`:
+Installation
+
+### 1. Add the following dependency to your `pom.xml`:
 
 ```xml
 <dependency>
@@ -11,7 +12,7 @@ Add the following dependency to your `pom.xml`:
 </dependency>
 ```
 
-2. Your First Model (The "Hello World")
+### 2. Your First Model (The "Hello World")
 
 Create a DTO and annotate it. This tells MyPoio how to translate the Excel columns into Java fields.
 
@@ -29,7 +30,7 @@ public class UserDto {
 }
 ```
 
-3. Reading the File
+### 3. Reading the File
 Use the ExcelReader to transform your InputStream into a list of valid objects.
 
 ```java
