@@ -4,8 +4,6 @@ MyPoio is a declarative, annotation-driven library for mapping Excel files to Ja
 
 While Apache POI provides powerful low-level access to document structures (`Workbooks`, `Sheets`, `Rows`), using it directly often leads to verbose, imperative code that is prone to `NullPointerException`, resource leaks, and difficult maintenance. MyPoio solves this by adopting a binding-first approach, similar to how Jackson handles JSON or Hibernate handles JDBC.
 
-The name is a portmanteau of Apache POI and the slang "Poio" (derived from Pollo - Chicken). The name is a portmanteau of Apache POI and the slang "Poio" (derived from Pollo - Chicken). Technical trivia: Just as handling raw chicken requires careful preparation, handling "raw" POI implementation details requires strict resource management to prevent code issues (memory leaks and unvalidated data). MyPoio abstracts this "raw" complexity, delivering safe, sanitized objects.
-
 # Architecture Overview
 
 **MyPoio** was designed with low coupling in mind. The core engine doesn't care how the Excel is read; it focuses on the mapping and validation logic.
